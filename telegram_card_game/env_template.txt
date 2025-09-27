@@ -1,0 +1,21 @@
+# Telegram Bot Configuration
+BOT_TOKEN=your_telegram_bot_token_here
+
+# Telegram API Configuration (для получения подарков)
+TELEGRAM_API_ID=your_telegram_api_id
+TELEGRAM_API_HASH=your_telegram_api_hash
+
+# Database Configuration
+DATABASE_URL=sqlite:///game.db
+
+# Game Settings
+MAX_MANA=10
+STARTING_HEALTH=30
+STARTING_MANA=1
+
+# Gift System Settings
+GIFT_TRANSFER_ENABLED=true
+GIFT_TRANSFER_FEE=0.05
+
+# Logging
+LOG_LEVEL=INFO

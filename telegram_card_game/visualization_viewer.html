@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎨 Telegram Card Game Bot - Визуализация</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .section h2 {
+            margin-top: 0;
+            color: #ffd700;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        
+        .card h3 {
+            margin: 10px 0 5px 0;
+            color: #ffd700;
+        }
+        
+        .card p {
+            margin: 5px 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        .scenario {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .scenario-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .scenario-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        
+        .ui-mockup {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .ui-mockup img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .stat-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #ffd700;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Telegram Card Game Bot - Визуализация</h1>
+        
+        <div class="section">
+            <h2>🎴 Галерея карточек</h2>
+            <p>Различные типы и редкости карточек с уникальным дизайном</p>
+            <div class="gallery">
+                <div class="card">
+                    <img src="showcase_card_1_legendary.png" alt="Золотой дракон">
+                    <h3>🟡 Золотой дракон</h3>
+                    <p>Легендарная карта</p>
+                    <p>💰8 ⚔️8 ❤️8</p>
+                </div>
+                <div class="card">
+                    <img src="showcase_card_2_epic.png" alt="Огненная молния">
+                    <h3>🟣 Огненная молния</h3>
+                    <p>Эпическая карта</p>
+                    <p>💰4 ⚔️6 ❤️0</p>
+                </div>
+                <div class="card">
+                    <img src="showcase_card_3_rare.png" alt="Меч воина">
+                    <h3>🔵 Меч воина</h3>
+                    <p>Редкая карта</p>
+                    <p>💰3 ⚔️5 ❤️0</p>
+                </div>
+                <div class="card">
+                    <img src="showcase_card_4_common.png" alt="Гоблин-разведчик">
+                    <h3>⚪ Гоблин-разведчик</h3>
+                    <p>Обычная карта</p>
+                    <p>💰1 ⚔️2 ❤️1</p>
+                </div>
+                <div class="card">
+                    <img src="showcase_card_5_common.png" alt="Магический щит">
+                    <h3>⚪ Магический щит</h3>
+                    <p>Обычная карта</p>
+                    <p>💰2 ⚔️0 ❤️0</p>
+                </div>
+                <div class="card">
+                    <img src="showcase_card_6_legendary.png" alt="Легендарный артефакт">
+                    <h3>🟡 Легендарный артефакт</h3>
+                    <p>Легендарная карта</p>
+                    <p>💰10 ⚔️12 ❤️0</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>🎮 Игровые сценарии</h2>
+            <p>Различные этапы игры с разным количеством существ и маны</p>
+            <div class="scenario">
+                <div class="scenario-item">
+                    <img src="scenario_early_game.png" alt="Начало игры">
+                    <h3>🌅 Начало игры</h3>
+                    <p>2-й ход, 2 маны у каждого игрока</p>
+                </div>
+                <div class="scenario-item">
+                    <img src="scenario_mid_game.png" alt="Середина игры">
+                    <h3>⚔️ Середина игры</h3>
+                    <p>5-й ход, существа на поле</p>
+                </div>
+                <div class="scenario-item">
+                    <img src="scenario_end_game.png" alt="Конец игры">
+                    <h3>🏁 Конец игры</h3>
+                    <p>8-й ход, решающий момент</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>📱 Интерфейс бота</h2>
+            <p>Мокап интерфейса Telegram бота с кнопками и навигацией</p>
+            <div class="ui-mockup">
+                <img src="telegram_ui_mockup.png" alt="Интерфейс бота">
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>📊 Статистика визуализации</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">Всего изображений</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Карточек</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Игровых сценария</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Редкости карт</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>🚀 Как использовать</h2>
+            <p>Для создания новых изображений запустите:</p>
+            <code style="background: rgba(0,0,0,0.3); padding: 10px; border-radius: 5px; display: block; margin: 10px 0;">
+                python3 visual_demo.py
+            </code>
+            <p>Это создаст полную галерею визуализации бота.</p>
+        </div>
+    </div>
+</body>
+</html>
